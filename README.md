@@ -3,12 +3,11 @@
 
 # Wallison Deyvid Durães Guimarães
 
-### Founder of WD Gestor | Full Stack Developer
+### Founder of WD Gestor | Software Engineering Student
 
-**Software Engineering · SaaS · Software Architecture · Security**
+**AI-Assisted Software Development · Technology · Innovation**
 
 [![Website](https://img.shields.io/badge/WD_Gestor-Website-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wdgestor.app.br)
-[![GitHub](https://img.shields.io/badge/GitHub-wallisondeyvid-181717?style=for-the-badge&logo=github)](https://github.com/wallisondeyvid)
 
 📍 Minas Gerais, Brazil
 
@@ -18,17 +17,29 @@
 
 ## About Me | Sobre mim
 
-🇺🇸 **English**
+### English
 
-Founder of WD Gestor, Full Stack Developer and Software Engineering student. Focused on building secure, scalable and modular enterprise software, with an emphasis on multi-tenant SaaS architecture, data integrity and software security.
+I am the founder of WD Gestor and a Software Engineering student.
 
-🇧🇷 **Português**
+My work combines entrepreneurship, product development, business requirements and AI-assisted software development.
 
-Fundador do WD Gestor, desenvolvedor Full Stack e estudante de Engenharia de Software. Dedico-me ao desenvolvimento de soluções empresariais seguras, escaláveis e modulares, com foco em arquitetura SaaS multi-tenant, integridade de dados e segurança de software.
+I am continuously expanding my technical knowledge through the development of enterprise management solutions, with a particular interest in software architecture, security and data privacy.
+
+### Português
+
+Sou fundador do WD Gestor e estudante de Engenharia de Software.
+
+Minha atuação combina empreendedorismo, desenvolvimento de produtos, definição de requisitos de negócio e desenvolvimento de software assistido por inteligência artificial.
+
+Busco ampliar continuamente meus conhecimentos técnicos por meio do desenvolvimento de soluções de gestão empresarial, com especial interesse em arquitetura de software, segurança e privacidade de dados.
 
 ---
 
-## Technology Stack | Tecnologias
+## Project Technology Stack | Tecnologias do projeto
+
+Technologies and tools used in the development of WD Gestor.
+
+Tecnologias e ferramentas utilizadas no desenvolvimento do WD Gestor.
 
 <div align="center">
 
@@ -47,17 +58,16 @@ Fundador do WD Gestor, desenvolvedor Full Stack e estudante de Engenharia de Sof
 
 ---
 
-## Areas of Focus | Áreas de atuação
+## Areas of Study and Practice | Áreas de estudo e prática
 
-- Full Stack Development
 - Software Engineering
-- Enterprise Software Architecture
-- Multi-Tenant SaaS Platforms
-- Authentication and Authorization
+- AI-Assisted Software Development
+- Product Development
+- Business Requirements
+- Multi-Tenant SaaS Architecture
 - Software Security and Data Privacy
-- Automated Testing and Quality Assurance
-- API Design and Development
-- Cloud Computing
+- Software Testing and Quality Assurance
+- Technical Documentation
 
 ---
 
@@ -65,11 +75,11 @@ Fundador do WD Gestor, desenvolvedor Full Stack e estudante de Engenharia de Sof
 
 ### WD Gestor
 
-An integrated enterprise management platform designed to simplify organizational processes through technology.
+An integrated enterprise management platform currently under development.
 
-Uma plataforma integrada de gestão empresarial, desenvolvida para simplificar processos organizacionais por meio da tecnologia.
+Uma plataforma integrada de gestão empresarial atualmente em desenvolvimento.
 
-**Business Solutions | Soluções empresariais**
+**Project scope | Escopo do projeto**
 
 - Enterprise Management
 - Condominium Management
@@ -77,28 +87,37 @@ Uma plataforma integrada de gestão empresarial, desenvolvida para simplificar p
 - Workforce Scheduling
 - Healthcare Management
 
-🌐 **Website:** [wdgestor.app.br](https://wdgestor.app.br)
+**My role | Minha atuação**
 
-🔒 Proprietary software under active development.
+- Product vision and strategy
+- Business requirements definition
+- AI-assisted software development
+- Functional validation and testing
+- Project management
+- Architectural decision-making with technical assistance
+
+Website: [wdgestor.app.br](https://wdgestor.app.br)
+
+Proprietary software under active development.
 
 ---
 
-## Professional Principles | Princípios profissionais
+## Development Principles | Princípios de desenvolvimento
 
 - Security by Design
 - Privacy by Design
-- Clean Architecture
-- Continuous Improvement
 - Data Integrity
-- Technical Excellence
+- Responsible Use of Artificial Intelligence
+- Continuous Learning
+- Continuous Improvement
 
 ---
 
 <div align="center">
 
-**Building technology. Creating solutions.**
+**Learning, building and evolving through technology.**
 
-*Construindo tecnologia. Criando soluções.*
+*Aprendendo, construindo e evoluindo por meio da tecnologia.*
 
 © Wallison Deyvid Durães Guimarães
 
