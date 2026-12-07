@@ -1,11 +1,9 @@
 
 <div align="center">
 
-# Wallison Deyvid Durães Guimarães
+<img src="./banner.png" alt="Wallison Deyvid Durães Guimarães | Founder of WD Gestor" width="100%">
 
-### Founder of WD Gestor | Software Engineering Student
-
-**AI-Assisted Software Development · Technology · Innovation**
+<br>
 
 [![Website](https://img.shields.io/badge/WD_Gestor-Website-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wdgestor.app.br)
 
